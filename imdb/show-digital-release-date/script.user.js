@@ -2,7 +2,7 @@
 
 // @name                IMDb - Show Digital Release Date
 // @description         Displays the digital release date for movies and TV shows on IMDb
-// @version             1.3
+// @version             1.3.1
 
 // @namespace           io.github.ni554n
 // @match               https://www.imdb.com/title/tt*
