@@ -51,7 +51,7 @@ requestTmdb(
               if (earliestReleaseDate === undefined) {
                 earliestReleaseDate = releaseDate;
               } else if (releaseDate < earliestReleaseDate) {
-                earliestReleaseDate = date.release_date;
+                earliestReleaseDate = releaseDate;
               }
             }
           }
